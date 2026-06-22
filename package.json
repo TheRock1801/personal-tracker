@@ -1,0 +1,16 @@
+{
+  "name": "personal-tracker",
+  "version": "1.0.0",
+  "description": "WhatsApp bot with countdown and tracking",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --experimental-sqlite --no-warnings src/index.js",
+    "dev": "node --experimental-sqlite --no-warnings --watch src/index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc13",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
